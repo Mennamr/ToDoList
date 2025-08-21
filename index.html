@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="todoStyle.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title-container">
+            <h1>Welcome to your to-do application</h1>
+        </div>
+        <form>
+            <label>Title</label>
+            <input type="text" placeholder="todo title" id="taskTitle">
+            <label>Description</label>
+            <input type="text" placeholder="todo description" id="taskDesc">
+            <button id="addBtn" onclick="addTask();">Add</button>
+             <button id="updateBtn" onclick="update();">Edit</button>
+        </form>
+        <div class="container-search">
+            <label>Search for a task</label>
+            <input type="text" id="search" onkeyup="search();">
+        </div>
+        <div class="container-tasks" id="content">
+           
+        </div>
+        
+    </div>
+    <script src="todo.js"></script>
+</body>
+</html>
